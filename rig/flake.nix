@@ -13,7 +13,7 @@
   inputs = {
     # Pinned in lockstep with the @sbc_deploy git_override in MODULE.bazel. These
     # are the revs fughilli/splanc's rig fleet builds with (known-good together).
-    sbc-deploy.url = "github:fughilli/sbc-deploy/23c03bdcefa0cd4b90ea1ec611456984d91a389a?dir=nix";
+    sbc-deploy.url = "github:fughilli/sbc-deploy/6330cb5db0370fb82e8e0af9ebb720fc03c83d3f?dir=nix";
     nixpkgs.follows = "sbc-deploy/nixpkgs";
 
     # The generalized reservation system (plain Go source; buildGoModule consumes

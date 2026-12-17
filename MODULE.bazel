@@ -34,5 +34,5 @@ bazel_dep(name = "sbc_deploy", version = "0.0.0")
 git_override(
     module_name = "sbc_deploy",
     remote = "https://github.com/fughilli/sbc-deploy.git",
-    commit = "23c03bdcefa0cd4b90ea1ec611456984d91a389a",
+    commit = "6330cb5db0370fb82e8e0af9ebb720fc03c83d3f",
 )
