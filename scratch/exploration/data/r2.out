@@ -1,0 +1,91 @@
+== frame snapshot 1 @0x200013a4 ==
+0003690 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200013a4:  aa 30 f0 18  80 00 a5 90  7f ff 2b b3  e8 4c f5 6b    |.0........+..L.k|
+200013b4:  f3 23 f2 89  fd 13 f4 63  07 0c 23 1e  fb cf e5 92    |.#.....c..#.....|
+200013c4:  08 86 0c 34  fd e1 f9 8d  00 b3 fd e8  f7 a0 ff 8a    |...4............|
+200013d4:  05 bb 05 72  01 fa fc a8  00 f1 00 61  fe 16 fd 15    |...r.......a....|
+200013e4:  ff 7f ff 85  ff 2c 01 78  01 b4 01 09  00 c5 ff 67    |.....,.x.......g|
+200013f4:  00 08 ff 48  01 4f fc 6a  fb ce 03 21  02 a2 ff fe    |...H.O.j...!....|
+20001404:  9a 5a 38 55  aa 30 48 18  80 00 a4 be  7f ff 2c 2e    |.Z8U.0H.......,.|
+20001414:  e8 3c f5 51  f3 0a f2 78  fd 1f f4 a6  06 fd 22 db    |.<.Q...x......".|
+20001424:  fb de e5 8e  08 70 0c 45  fd f9 f9 9b  00 91 fd e3    |.....p.E........|
+20001434:  f7 df ff 9f  05 7a 05 4c  01 dd fc f9  01 0e 00 53    |.....z.L.......S|
+20001444:  fe 04 fc e1  ff 5e ff c4  ff 7b 01 46  01 6a 01 12    |.....^...{.F.j..|
+20001454:  00 dd ff 6e  00 19 ff 48  01 1f fc 49  fb da 03 3e    |...n...H...I...>|
+20001464:  02 b7 ff dd  9a 77 3d 55                             |.....w=U|
+== frame snapshot 2 @0x200013a4 ==
+0003592 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200013a4:  aa 30 00 18  80 00 a4 28  7f ff 2c 9d  e8 32 f5 0c    |.0.....(..,..2..|
+200013b4:  f2 e1 f2 95  fd 38 f4 58  07 01 23 26  fb c9 e5 6e    |.....8.X..#&...n|
+200013c4:  08 95 0c 5b  fd ea f9 98  00 88 fd dd  f7 a4 ff b0    |...[............|
+200013d4:  05 be 05 47  01 f4 fc cd  00 e2 00 50  fe 3e fd 10    |...G.......P.>..|
+200013e4:  ff 50 ff 94  ff 50 01 55  01 a4 01 3d  00 c2 ff 52    |.P...P.U...=...R|
+200013f4:  00 06 ff 16  01 37 fc 8b  fc 22 03 6a  02 cb 00 0e    |.....7...".j....|
+20001404:  9a 74 3a 55  aa 30 58 18  80 00 a4 f5  7f ff 2b f9    |.t:U.0X.......+.|
+20001414:  e8 21 f5 5f  f3 4f f2 95  fc cc f4 82  07 2a 22 f1    |.!._.O.......*".|
+20001424:  fb be e5 78  08 83 0c 6a  fd d8 f9 5c  00 b1 fd e5    |...x...j...\....|
+20001434:  f7 bf ff ad  05 bc 05 3a  01 d7 fc f1  00 cc 00 40    |.......:.......@|
+20001444:  fe 7e fc fe  ff 14 ff b0  ff 97 01 3c  01 50 01 57    |.~.........<.P.W|
+20001454:  00 f5 ff 45  ff f4 ff 16  01 55 fc 64  fb c8 03 64    |...E.....U.d...d|
+20001464:  02 7d ff fd  9a 69 3f 55                             |.}...i?U|
+== frame snapshot 3 @0x200013a4 ==
+0003591 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200013a4:  aa 30 f0 18  80 00 a5 6c  7f ff 2b c5  e8 6c f5 2e    |.0.....l..+..l..|
+200013b4:  f3 15 f2 cf  fd 2b f4 81  07 0f 23 0f  fb ca e5 78    |.....+....#....x|
+200013c4:  08 87 0c 42  fd ea f9 9b  00 96 fd d9  f7 c1 ff 8b    |...B............|
+200013d4:  05 aa 05 60  01 f2 fc c6  00 e2 00 55  fe 50 fc f3    |...`.......U.P..|
+200013e4:  ff 3c ff aa  ff 87 01 52  01 6b 01 3f  00 ea ff 40    |.<.....R.k.?...@|
+200013f4:  ff e0 ff 7d  01 14 fc 69  fc 19 03 5a  02 71 ff ea    |...}...i...Z.q..|
+20001404:  9a 31 38 55  aa 30 48 18  80 00 a4 f3  7f ff 2c 2a    |.18U.0H.......,*|
+20001414:  e8 33 f5 1c  f3 39 f2 b0  fc e2 f4 81  07 32 22 e0    |.3...9.......2".|
+20001424:  fb ac e5 8c  08 a9 0c 5d  fd dd f9 95  00 8c fd c1    |.......]........|
+20001434:  f7 b9 ff b3  05 d8 05 47  02 13 fc fa  00 a9 00 24    |.......G.......$|
+20001444:  fe 93 fd 23  fe f6 ff 82  ff 9f 01 66  01 6d 01 2c    |...#.......f.m.,|
+20001454:  00 f8 ff 60  ff ee ff 02  01 3a fc ae  fb dc 03 14    |...`.....:......|
+20001464:  02 c7 ff ea  9a 49 3d 55                             |.....I=U|
+== frame snapshot 4 @0x200013a4 ==
+0003582 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200013a4:  aa 30 f0 18  80 00 a5 6d  7f ff 2b d7  e8 5a f5 36    |.0.....m..+..Z.6|
+200013b4:  f3 11 f2 b6  fd 11 f4 8a  07 40 22 cd  fb a9 e5 ac    |.........@".....|
+200013c4:  08 6d 0c 3e  fd ed f9 97  00 a7 fd ce  f7 be ff ab    |.m.>............|
+200013d4:  05 e1 05 36  01 a9 fc ee  00 ff 00 67  fe 3b fc e1    |...6.......g.;..|
+200013e4:  ff 6a ff be  ff 25 01 46  01 9b 01 32  00 df ff 56    |.j...%.F...2...V|
+200013f4:  00 0f ff 2e  01 09 fc 4b  fc 22 03 60  02 74 ff f1    |.......K.".`.t..|
+20001404:  9a e1 3e 55  aa 30 f8 18  80 00 a5 41  7f ff 2b d7    |..>U.0.....A..+.|
+20001414:  e8 68 f5 16  f3 36 f2 e3  fc fc f4 80  07 18 22 e0    |.h...6........".|
+20001424:  fb bb e5 90  08 88 0c 3b  fd d7 f9 ad  00 b1 fd c4    |.......;........|
+20001434:  f7 a8 ff cd  05 ca 05 15  01 cd fc e2  00 f9 00 56    |...............V|
+20001444:  fe 29 fd 15  ff 65 ff 82  ff 55 01 61  01 89 01 2e    |.)...e...U.a....|
+20001454:  00 d6 ff 83  00 0a fe e6  01 10 fc 91  fc 1b 03 2f    |.............../|
+20001464:  02 76 00 06  9a bd 3f 55                             |.v....?U|
+== frame snapshot 5 @0x200013a4 ==
+0003604 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200013a4:  aa 30 20 18  80 00 a4 a7  7f ff 2c 33  e8 1f f5 3b    |.0 .......,3...;|
+200013b4:  f3 32 f2 9f  fc f4 f4 71  07 1d 22 f1  fb b7 e5 9b    |.2.....q..".....|
+200013c4:  08 a6 0c 49  fd c2 f9 83  00 b9 fd e4  f7 9c ff 8b    |...I............|
+200013d4:  05 e4 05 53  01 c9 fc c5  01 13 00 6a  fe 32 fc e1    |...S.......j.2..|
+200013e4:  ff 6c ff d6  ff 34 01 45  01 9a 01 47  00 bd ff 39    |.l...4.E...G...9|
+200013f4:  00 0e ff 3d  01 10 fc 5b  fc 0c 03 1a  02 5b ff f3    |...=...[.....[..|
+20001404:  9a 50 3e 55  aa 30 78 18  80 00 a4 d5  7f ff 2c 3f    |.P>U.0x.......,?|
+20001414:  e8 49 f5 14  f3 3b f2 9e  fc f9 f4 9f  07 16 22 e0    |.I...;........".|
+20001424:  fb d2 e5 90  08 62 0c 5b  fe 04 f9 6f  00 9c fd fe    |.....b.[...o....|
+20001434:  f7 a0 ff a9  05 b5 05 04  01 ea fc e7  00 e4 00 4e    |...............N|
+20001444:  fe 59 fc f7  ff 32 ff b2  ff 64 01 34  01 9c 01 4d    |.Y...2...d.4...M|
+20001454:  00 c6 ff 4d  00 1b ff 3c  01 20 fc 54  fb ee 03 64    |...M...<. .T...d|
+20001464:  02 8c ff c7  9a 7c 33 55                             |.....|3U|
+== frame snapshot 6 @0x200013a4 ==
+0003580 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200013a4:  aa 30 f0 18  80 00 a5 64  7f ff 2b bb  e8 63 f5 4c    |.0.....d..+..c.L|
+200013b4:  f3 02 f2 bb  fd 0f f4 91  07 0e 22 cb  fb ce e5 9d    |..........".....|
+200013c4:  08 68 0c 2b  fd ef f9 8e  00 a7 fd f1  f7 d3 ff 9b    |.h.+............|
+200013d4:  05 95 05 38  02 01 fc e0  00 c6 00 5b  fe 54 fc f3    |...8.......[.T..|
+200013e4:  ff 44 ff b5  ff 67 01 4b  01 88 01 16  00 ba ff 65    |.D...g.K.......e|
+200013f4:  00 32 ff 29  01 37 fc 78  fb c2 03 26  02 d1 ff fd    |.2.).7.x...&....|
+20001404:  9a c2 3e 55  aa 30 f8 18  80 00 a5 8e  7f ff 2b a4    |..>U.0........+.|
+20001414:  e8 51 f5 46  f3 23 f2 ca  fd 03 f4 6f  07 19 22 d8    |.Q.F.#.....o..".|
+20001424:  fb c2 e5 b0  08 86 0c 2e  fd df f9 a1  00 9e fd c3    |................|
+20001434:  f7 a2 ff d2  05 d7 04 f7  01 ef fc ed  00 df 00 88    |................|
+20001444:  fe 30 fc c2  ff 5b ff cc  ff 6d 01 52  01 58 01 1e    |.0...[...m.R.X..|
+20001454:  01 10 ff 5d  ff d6 ff 4c  01 4a fc 12  fb fc 03 7a    |...]...L.J.....z|
+20001464:  02 8f ff fb  9a dd 3f 55                             |......?U|
+DONE

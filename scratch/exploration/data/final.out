@@ -1,0 +1,18 @@
+== flash committed stock firmware ==
+0004012 I Loading /run/hitl/flash-lock/rd03e-fw.elf [load_cmd]
+[---|---|---|---|---|---|---|---|---|----]
+[========================================]
+0004775 I Erased 1024 bytes (1 sector), programmed 1024 bytes (1 page), skipped 2048 bytes (2 pages) at 4.02 kB/s [loader]
+rc=0
+== DBG_REPORT (verify distance) ==
+0003601 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200000c8:  0000 0000 0000 0033                        |.......3|
+0003585 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200000c8:  0000 0000 0000 0055                        |.......U|
+0003618 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200000c8:  0002 0166 0010 0077                        |...f...w|
+0003577 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200000c8:  0002 008e 0007 0099                        |........|
+0003586 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200000c8:  0000 0000 0000 00bb                        |........|
+DONE

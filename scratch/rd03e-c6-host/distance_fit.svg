@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" font-family="sans-serif">
+<rect width="720" height="520" fill="#0f1117"/>
+<line x1="70.0" y1="30" x2="70.0" y2="465" stroke="#242a36"/>
+<text x="70.0" y="481" fill="#8b93a7" font-size="11" text-anchor="middle">0</text>
+<line x1="70" y1="465.0" x2="695" y2="465.0" stroke="#242a36"/>
+<text x="64" y="469.0" fill="#8b93a7" font-size="11" text-anchor="end">0</text>
+<line x1="174.2" y1="30" x2="174.2" y2="465" stroke="#242a36"/>
+<text x="174.2" y="481" fill="#8b93a7" font-size="11" text-anchor="middle">40</text>
+<line x1="70" y1="392.5" x2="695" y2="392.5" stroke="#242a36"/>
+<text x="64" y="396.5" fill="#8b93a7" font-size="11" text-anchor="end">40</text>
+<line x1="278.3" y1="30" x2="278.3" y2="465" stroke="#242a36"/>
+<text x="278.3" y="481" fill="#8b93a7" font-size="11" text-anchor="middle">80</text>
+<line x1="70" y1="320.0" x2="695" y2="320.0" stroke="#242a36"/>
+<text x="64" y="324.0" fill="#8b93a7" font-size="11" text-anchor="end">80</text>
+<line x1="382.5" y1="30" x2="382.5" y2="465" stroke="#242a36"/>
+<text x="382.5" y="481" fill="#8b93a7" font-size="11" text-anchor="middle">120</text>
+<line x1="70" y1="247.5" x2="695" y2="247.5" stroke="#242a36"/>
+<text x="64" y="251.5" fill="#8b93a7" font-size="11" text-anchor="end">120</text>
+<line x1="486.7" y1="30" x2="486.7" y2="465" stroke="#242a36"/>
+<text x="486.7" y="481" fill="#8b93a7" font-size="11" text-anchor="middle">160</text>
+<line x1="70" y1="175.0" x2="695" y2="175.0" stroke="#242a36"/>
+<text x="64" y="179.0" fill="#8b93a7" font-size="11" text-anchor="end">160</text>
+<line x1="590.8" y1="30" x2="590.8" y2="465" stroke="#242a36"/>
+<text x="590.8" y="481" fill="#8b93a7" font-size="11" text-anchor="middle">200</text>
+<line x1="70" y1="102.5" x2="695" y2="102.5" stroke="#242a36"/>
+<text x="64" y="106.5" fill="#8b93a7" font-size="11" text-anchor="end">200</text>
+<line x1="695.0" y1="30" x2="695.0" y2="465" stroke="#242a36"/>
+<text x="695.0" y="481" fill="#8b93a7" font-size="11" text-anchor="middle">240</text>
+<line x1="70" y1="30.0" x2="695" y2="30.0" stroke="#242a36"/>
+<text x="64" y="34.0" fill="#8b93a7" font-size="11" text-anchor="end">240</text>
+<line x1="70.0" y1="432.9" x2="695.0" y2="40.0" stroke="#5ac8fa" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="195.0" cy="354.4" r="5" fill="#ff5a5f"/>
+<text x="204.0" y="348.4" fill="#e6e9ef" font-size="11">48cm, 61</text>
+<circle cx="387.7" cy="233.0" r="5" fill="#ff5a5f"/>
+<text x="396.7" y="227.0" fill="#e6e9ef" font-size="11">122cm, 128</text>
+<circle cx="598.6" cy="100.7" r="5" fill="#ff5a5f"/>
+<text x="607.6" y="94.7" fill="#e6e9ef" font-size="11">203cm, 201</text>
+<text x="70" y="18" fill="#e6e9ef" font-size="14">Rd-03E UART value vs corner-reflector distance</text>
+<text x="360" y="514" fill="#5ac8fa" font-size="12" text-anchor="middle">value = 0.903*cm + 17.7   (R2=1.0000)   ~1.11 cm/LSB</text>
+<text x="382" y="499" fill="#8b93a7" font-size="11" text-anchor="middle">distance (cm)</text>
+</svg>

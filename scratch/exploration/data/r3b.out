@@ -1,0 +1,43 @@
+== flash ours ==
+0004024 I Loading /run/hitl/flash-lock/rd03e-fw.elf [load_cmd]
+[---|---|---|---|---|---|---|---|---|----]
+[========================================]
+0004878 I Erased 3072 bytes (3 sectors), programmed 3072 bytes (3 pages), skipped 0 bytes (0 pages) at 3.58 kB/s [loader]
+rc=0
+== DBG_REPORT [type val bin tick] @0x200000c8 ==
+0003597 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200000c8:  0000 0000 0000 0033                        |.......3|
+== DBG_REPORT [type val bin tick] @0x200000c8 ==
+0003576 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200000c8:  0000 0000 0000 0058                        |.......X|
+== DBG_REPORT [type val bin tick] @0x200000c8 ==
+0003578 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200000c8:  0002 0117 000e 007d                        |.......}|
+== DBG_REPORT [type val bin tick] @0x200000c8 ==
+0003570 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200000c8:  0000 0000 0000 00a2                        |........|
+== DBG_REPORT [type val bin tick] @0x200000c8 ==
+0003569 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200000c8:  0000 0000 0000 00c8                        |........|
+== DBG_REPORT [type val bin tick] @0x200000c8 ==
+0003585 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200000c8:  0000 0000 0000 00ed                        |........|
+== DBG_REPORT [type val bin tick] @0x200000c8 ==
+0003583 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200000c8:  0002 0131 000f 0112                        |...1....|
+== DBG_REPORT [type val bin tick] @0x200000c8 ==
+0003574 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200000c8:  0000 0000 0000 0137                        |.......7|
+== DBG_REPORT [type val bin tick] @0x200000c8 ==
+0003586 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200000c8:  0000 0000 0000 015d                        |.......]|
+== DBG_REPORT [type val bin tick] @0x200000c8 ==
+0003574 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200000c8:  0000 0000 0000 0182                        |........|
+== DBG_REPORT [type val bin tick] @0x200000c8 ==
+0003590 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200000c8:  0002 0143 0010 01a7                        |...C....|
+== DBG_REPORT [type val bin tick] @0x200000c8 ==
+0003577 W Generic 'cortex_m' target type is selected by default; is this intentional? You will be able to debug most devices, but not program flash. To set the target type use the '--target' argument or 'target_override' option. Use 'pyocd list --targets' to see available targets types. [board]
+200000c8:  0000 0000 0000 01cd                        |........|
+DONE

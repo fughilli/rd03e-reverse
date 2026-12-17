@@ -1,0 +1,12 @@
+{
+  "chip": "esp32c6",
+  "flash_mode": "dio",
+  "flash_freq": "80m",
+  "flash_size": "4MB",
+  "images": [
+    {"offset": "0x0",     "file": "bootloader.bin"},
+    {"offset": "0x8000",  "file": "partitions.bin"},
+    {"offset": "0xe000",  "file": "boot_app0.bin"},
+    {"offset": "0x10000", "file": "app.bin"}
+  ]
+}

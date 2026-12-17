@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" font-family="sans-serif">
+<rect width="760" height="540" fill="#0f1117"/>
+<line x1="70.0" y1="34" x2="70.0" y2="482" stroke="#222835"/>
+<text x="70.0" y="497" fill="#8b93a7" font-size="10" text-anchor="middle">0</text>
+<line x1="70" y1="482.0" x2="735" y2="482.0" stroke="#222835"/>
+<text x="64" y="486.0" fill="#8b93a7" font-size="10" text-anchor="end">0</text>
+<line x1="140.0" y1="34" x2="140.0" y2="482" stroke="#222835"/>
+<text x="140.0" y="497" fill="#8b93a7" font-size="10" text-anchor="middle">40</text>
+<line x1="70" y1="434.8" x2="735" y2="434.8" stroke="#222835"/>
+<text x="64" y="438.8" fill="#8b93a7" font-size="10" text-anchor="end">40</text>
+<line x1="210.0" y1="34" x2="210.0" y2="482" stroke="#222835"/>
+<text x="210.0" y="497" fill="#8b93a7" font-size="10" text-anchor="middle">80</text>
+<line x1="70" y1="387.7" x2="735" y2="387.7" stroke="#222835"/>
+<text x="64" y="391.7" fill="#8b93a7" font-size="10" text-anchor="end">80</text>
+<line x1="280.0" y1="34" x2="280.0" y2="482" stroke="#222835"/>
+<text x="280.0" y="497" fill="#8b93a7" font-size="10" text-anchor="middle">120</text>
+<line x1="70" y1="340.5" x2="735" y2="340.5" stroke="#222835"/>
+<text x="64" y="344.5" fill="#8b93a7" font-size="10" text-anchor="end">120</text>
+<line x1="350.0" y1="34" x2="350.0" y2="482" stroke="#222835"/>
+<text x="350.0" y="497" fill="#8b93a7" font-size="10" text-anchor="middle">160</text>
+<line x1="70" y1="293.4" x2="735" y2="293.4" stroke="#222835"/>
+<text x="64" y="297.4" fill="#8b93a7" font-size="10" text-anchor="end">160</text>
+<line x1="420.0" y1="34" x2="420.0" y2="482" stroke="#222835"/>
+<text x="420.0" y="497" fill="#8b93a7" font-size="10" text-anchor="middle">200</text>
+<line x1="70" y1="246.2" x2="735" y2="246.2" stroke="#222835"/>
+<text x="64" y="250.2" fill="#8b93a7" font-size="10" text-anchor="end">200</text>
+<line x1="490.0" y1="34" x2="490.0" y2="482" stroke="#222835"/>
+<text x="490.0" y="497" fill="#8b93a7" font-size="10" text-anchor="middle">240</text>
+<line x1="70" y1="199.1" x2="735" y2="199.1" stroke="#222835"/>
+<text x="64" y="203.1" fill="#8b93a7" font-size="10" text-anchor="end">240</text>
+<line x1="560.0" y1="34" x2="560.0" y2="482" stroke="#222835"/>
+<text x="560.0" y="497" fill="#8b93a7" font-size="10" text-anchor="middle">280</text>
+<line x1="70" y1="151.9" x2="735" y2="151.9" stroke="#222835"/>
+<text x="64" y="155.9" fill="#8b93a7" font-size="10" text-anchor="end">280</text>
+<line x1="630.0" y1="34" x2="630.0" y2="482" stroke="#222835"/>
+<text x="630.0" y="497" fill="#8b93a7" font-size="10" text-anchor="middle">320</text>
+<line x1="70" y1="104.7" x2="735" y2="104.7" stroke="#222835"/>
+<text x="64" y="108.7" fill="#8b93a7" font-size="10" text-anchor="end">320</text>
+<line x1="700.0" y1="34" x2="700.0" y2="482" stroke="#222835"/>
+<text x="700.0" y="497" fill="#8b93a7" font-size="10" text-anchor="middle">360</text>
+<line x1="70" y1="57.6" x2="735" y2="57.6" stroke="#222835"/>
+<text x="64" y="61.6" fill="#8b93a7" font-size="10" text-anchor="end">360</text>
+<rect x="549.5" y="34" width="147.0" height="448" fill="#ff5a5f" opacity="0.07"/>
+<text x="623.0" y="46" fill="#ff8a8f" font-size="10" text-anchor="middle">fade-out</text>
+<line x1="70.0" y1="459.1" x2="595.0" y2="145.9" stroke="#5ac8fa" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="154.0" cy="410.1" r="5.5" fill="#39d98a"/>
+<text x="162.0" y="404.1" fill="#cdd3df" font-size="10">48cm:61 (100%)</text>
+<circle cx="283.5" cy="331.1" r="5.5" fill="#39d98a"/>
+<text x="291.5" y="325.1" fill="#cdd3df" font-size="10">122cm:128 (100%)</text>
+<circle cx="425.2" cy="245.0" r="5.5" fill="#39d98a"/>
+<text x="433.2" y="239.0" fill="#cdd3df" font-size="10">203cm:201 (100%)</text>
+<circle cx="497.0" cy="204.9" r="5.5" fill="#39d98a"/>
+<text x="505.0" y="198.9" fill="#cdd3df" font-size="10">244cm:235 (97%)</text>
+<circle cx="549.5" cy="174.3" r="5.5" fill="#ffd166"/>
+<text x="557.5" y="168.3" fill="#cdd3df" font-size="10">274cm:261 (81%)</text>
+<circle cx="603.8" cy="92.9" r="5.5" fill="#ff5a5f"/>
+<text x="611.8" y="86.9" fill="#cdd3df" font-size="10">305cm:330 (50%)</text>
+<circle cx="696.5" cy="482.0" r="5.5" fill="#6b7280"/>
+<text x="704.5" y="476.0" fill="#cdd3df" font-size="10">358cm: no target</text>
+<text x="70" y="18" fill="#e6e9ef" font-size="14">Rd-03E range calibration + stock max-range (corner reflector)</text>
+<text x="380" y="532" fill="#5ac8fa" font-size="12" text-anchor="middle">value = 0.886*cm + 19.4  (R2=0.9998, 1.13 cm/LSB) | clean to ~244cm, 50% at 305cm, gone by 358cm</text>
+<text x="402" y="514" fill="#8b93a7" font-size="11" text-anchor="middle">distance (cm)</text>
+</svg>

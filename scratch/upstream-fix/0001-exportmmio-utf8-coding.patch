@@ -1,0 +1,29 @@
+From cf8b10d68fcfdd5ff2c087774b8c5bb71d112316 Mon Sep 17 00:00:00 2001
+From: Kevin <kevin@floatcargo.com>
+Date: Mon, 9 Nov 2026 21:00:41 +0000
+Subject: [PATCH] ghidra/ExportMmio: declare utf-8 source encoding (Jython 2.7
+ fix)
+
+Ghidra's headless analyzer runs post-scripts under Jython 2.7, which rejects
+the non-ASCII em-dash in the module comment with "SyntaxError: Non-ASCII
+character ... but no encoding declared" (PEP 263). Ghidra 11.2.1 hit this on an
+ARM Cortex-M target, aborting the MMIO export. Declare the encoding so the
+analyzer parses the script on any Jython-2 Ghidra.
+
+Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>
+---
+ ghidra/scripts/ExportMmio.py | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/ghidra/scripts/ExportMmio.py b/ghidra/scripts/ExportMmio.py
+index 5d7fdfa..fa64bc0 100644
+--- a/ghidra/scripts/ExportMmio.py
++++ b/ghidra/scripts/ExportMmio.py
+@@ -1,3 +1,4 @@
++# -*- coding: utf-8 -*-
+ # Ghidra headless post-script: export every observed MMIO register access.
+ #
+ # Emits CSV rows (function,insn_addr,access,target_addr,mnemonic,text) for each
+-- 
+2.43.0
+

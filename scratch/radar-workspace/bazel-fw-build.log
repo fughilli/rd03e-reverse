@@ -1,0 +1,19 @@
+INFO: Invocation ID: 23481c52-d78f-4015-819d-753f35164199
+Computing main repo mapping: 
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: target //:rd03e_fw_bin (1 packages loaded, 0 targets configured)
+Analyzing: target //:rd03e_fw_bin (1 packages loaded, 0 targets configured)
+
+Analyzing: target //:rd03e_fw_bin (106 packages loaded, 2488 targets configured)
+
+DEBUG: /home/claude/.cache/bazel/_bazel_claude/977dd927294e20dbf64b21ea8263147c/external/rules_rust+/rust/private/rust.bzl:103:18: 
+WARNING: Target @@//:link_script in 'deps' of @@//:rd03e_fw is a C++ library. Only Rust targets are allowed in 'deps'. Please use 'link_deps' for manual FFI linkage. Support for C++ libraries in 'deps' is deprecated and will be removed in a future release.
+INFO: Analyzed target //:rd03e_fw_bin (113 packages loaded, 17018 targets configured).
+INFO: Found 1 target...
+Target //:rd03e_fw_bin up-to-date:
+  bazel-bin/rd03e_fw_bin.bin
+INFO: Elapsed time: 4.441s, Critical Path: 0.03s
+INFO: 1 process: 117 action cache hit, 1 internal.
+INFO: Build completed successfully, 1 total action

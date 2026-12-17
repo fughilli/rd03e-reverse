@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SWD Link</title>
+<style>
+  :root { --bg:#1f2430; --fg:#e6e9ef; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { height:100%; }
+  body {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg); color: var(--fg);
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    text-align:center; padding: 4vmin; gap: 2.5vmin;
+    transition: background-color .25s ease;
+    -webkit-font-smoothing:antialiased;
+    overflow:hidden;
+  }
+  /* states */
+  body.ok   { --bg:#0b7a2f; --fg:#eafff0; }
+  body.open { --bg:#b00f1f; --fg:#fff0f1; }
+  body.wait { --bg:#4a4f5c; --fg:#e6e9ef; }
+
+  #status {
+    font-weight:900; letter-spacing:-.02em; line-height:.92;
+    font-size: clamp(64px, 26vw, 460px);
+    text-shadow: 0 2px 24px rgba(0,0,0,.28);
+  }
+  #sub {
+    font-size: clamp(18px, 4.5vw, 54px); font-weight:700; opacity:.92;
+    letter-spacing:.01em;
+  }
+  #flash {
+    font-size: clamp(16px, 4vw, 46px); font-weight:800;
+    padding:.35em 1em; border-radius: 999px;
+    background: rgba(255,255,255,.16); border:2px solid rgba(255,255,255,.5);
+    opacity:0; transform:scale(.96); transition: opacity .2s, transform .2s;
+  }
+  #flash.show { opacity:1; transform:scale(1); animation: pop 1.1s ease-in-out infinite; }
+  @keyframes pop { 0%,100%{transform:scale(1)} 50%{transform:scale(1.04)} }
+
+  #strip { display:flex; gap: .5vmin; flex-wrap:wrap; justify-content:center; max-width: 94vw; }
+  #strip i {
+    width: clamp(10px, 2.4vw, 26px); height: clamp(18px, 4.6vw, 48px);
+    border-radius: 4px; background: rgba(255,255,255,.22);
+  }
+  #strip i.ok   { background:#53e08a; }
+  #strip i.open { background:#ff6b78; }
+
+  #meta {
+    font-size: clamp(13px, 2.6vw, 28px); font-weight:600; opacity:.85;
+    display:flex; gap:1.4em; flex-wrap:wrap; justify-content:center;
+  }
+  #dot { display:inline-block; width:.7em; height:.7em; border-radius:50%;
+         background: currentColor; margin-right:.35em; vertical-align:middle;
+         animation: blink 1.6s ease-in-out infinite; }
+  @keyframes blink { 0%,100%{opacity:1} 50%{opacity:.25} }
+  .stale #dot { animation:none; opacity:.3; }
+</style>
+</head>
+<body class="wait">
+  <div id="flash">⚡ READY TO FLASH</div>
+  <div id="status">…</div>
+  <div id="sub">starting up</div>
+  <div id="strip"></div>
+  <div id="meta">
+    <span><span id="dot"></span><span id="rate">—</span> last 20</span>
+    <span id="age">—</span>
+    <span>SWD IDCODE poll</span>
+  </div>
+
+<script>
+const EL = { body:document.body, status:document.getElementById('status'),
+  sub:document.getElementById('sub'), flash:document.getElementById('flash'),
+  strip:document.getElementById('strip'), rate:document.getElementById('rate'),
+  age:document.getElementById('age') };
+
+function render(ts, hist) {
+  const now = Date.now()/1000;
+  const ageSec = ts ? Math.max(0, now - ts) : null;
+  const stale = ageSec === null || ageSec > 25;   // poller hasn't updated recently
+  const real = hist.filter(h => h==='OK' || h==='OPEN');
+  const latest = real.length ? real[real.length-1] : null;
+
+  let state = 'wait', word = 'WAITING', sub = 'no reading yet';
+  if (!stale && latest === 'OK')   { state='ok';   word='CONNECTED'; sub='SWD IDCODE 0x19090410'; }
+  if (!stale && latest === 'OPEN') { state='open'; word='OPEN';      sub='no response (ACK 5)'; }
+  if (stale) { state='wait'; word = latest==='OK' ? 'CONNECTED?' : 'WAITING'; sub='poller stalled — reconnecting'; }
+
+  EL.body.className = state + (stale ? ' stale' : '');
+  EL.status.textContent = word;
+  EL.sub.textContent = sub;
+
+  // flash-ready: last 6 real readings all OK and fresh
+  const last6 = real.slice(-6);
+  const ready = !stale && last6.length === 6 && last6.every(h => h==='OK');
+  EL.flash.classList.toggle('show', ready);
+  if (ready) EL.sub.textContent = 'solid — hold it here';
+
+  // history strip (last 40)
+  const show = real.slice(-40);
+  EL.strip.innerHTML = '';
+  for (const h of show) { const i=document.createElement('i'); i.className = h.toLowerCase(); EL.strip.appendChild(i); }
+
+  // success rate over last 20
+  const l20 = real.slice(-20);
+  const ok = l20.filter(h=>h==='OK').length;
+  EL.rate.textContent = l20.length ? Math.round(100*ok/l20.length) + '% ok' : '—';
+  EL.age.textContent = ageSec===null ? '—' : (ageSec<2 ? 'just now' : Math.round(ageSec)+'s ago');
+}
+
+async function tick() {
+  try {
+    const r = await fetch('log.txt?t=' + Date.now(), {cache:'no-store'});
+    const lines = (await r.text()).split('\n').map(s=>s.trim()).filter(Boolean);
+    const ts = parseInt(lines[0], 10) || 0;
+    render(ts, lines.slice(1));
+  } catch (e) {
+    render(0, []);
+  }
+}
+tick();
+setInterval(tick, 1500);
+</script>
+</body>
+</html>

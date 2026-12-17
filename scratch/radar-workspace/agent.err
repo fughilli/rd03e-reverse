@@ -1,0 +1,1066 @@
+reserved id=5132d15a7381fe3b on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+error: signal: killed
+reserved id=2443e77f41d7de25 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+error: signal: killed
+reserved id=6246ca4870cf4e0a on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=4cfd92f8a4d31c5b on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=26b248fead468653 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=c38ae9129e8ee460 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=ee1d4d4a5d8b3eb7 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=56a7ed1d331fabd2 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=229f8ae6d22f90fb on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=e52a55359b4eb8bc on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=0102b71a4a3edba4 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=b6a64ff83f78f003 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=f4a2cd4e705dae61 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=8f551c0ee1bb5ef1 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=00143094177e5970 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=63edde3fd119a695 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=65e26413a8dd02ae on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=2ba34f968290fcf0 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=b4e69b59f29f62ab on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=5e4cc38bbba1e58a on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=21133cb55ad5d1d4 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=3da95108e270385c on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=b1a096fcd6da7a25 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=b0da76251e6d7747 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=3fe9f29972ead379 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=9239af8d6df6c834 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=a2041cede17c472d on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=b449b956079b653e on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=1ad2281cda080fac on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=a1adfb63cb80f37c on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=9f0408f8460af9b4 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=24a7a6ea1aed5a40 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=1307731994ddc949 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=e3532bacaf773c3d on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=a59fedbc724fbf1d on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=8614ab0b53cd6ab2 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=8f057cf90151ef88 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=51019c8150345420 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=80b0cb2552636322 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=e43d5328309f4ab3 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=260ce0acc4910b8b on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=e7a19c3101b86242 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=a69d66e8601b5dd7 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=a9fc52aa29bc03f0 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=373d81041b19f739 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=2734549384c14bed on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=f58d38c5a9d9e656 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=bc6b6b8d1fcc91ec on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=aad1ffffbdd037b7 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=70a07a0f7a3c25a0 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=2b559b20d8bb7136 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=a9ec5e7a0d49af5f on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=2da02bb7f96ab3a8 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=93530530fa073e6d on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=3a8b22254cafa1ca on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=bc225962c1fda50f on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=2f8eae70c819c9c6 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=e1ab4e79427966a5 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=886337f9b109b9e1 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=a93e3e32237435bd on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=0d0c04fbbcc445e5 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=777a46b4bc309303 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=472726354fc24368 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=8b70b42903022642 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=3b6867fdaec930be on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=00c7719c9abcbdbf on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=75536fc5a4826769 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=122827a13cafa6e7 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=de0e1cf73ecb1663 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=d2367ff7fb699c6a on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=a7c69249964c1ba1 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=3f7f44a35ff4e4c4 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=d9743c6444e9c5e7 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=514d4e99966240e2 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=d3feb1d5defa8481 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=48eeea0401efe269 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=ddf8a833f80b2e07 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=6c216145022ac2e3 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=7fa9035407e510ff on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=a3e9de233e553b63 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=f70b14952e72a73b on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=23d75b5ce501ed6e on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=c5141be84b2037e9 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=9460ee22c3ad6424 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=7d49d093ccb3117a on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=bac279a2535acda8 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=c128c7749977da79 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=31388cb86603fe9e on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=6e10f4f35f8e6722 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=ca518c3c92140120 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=acc0ef13f5dc29f1 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=e4db712f0f9ecf84 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=2a326aa031a2cbde on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=1976737ff9943de9 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=086b202250b92bd2 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=f94c43e0a833ef3e on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=b1d722889bc874e6 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=12b9b7bf67291611 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=3ee723e749663701 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=ae0cf74254a4e81d on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=89d82713465aade7 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=db7045df46455253 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=f266fcf7f3fda035 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=ac1af1315c343056 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=b57029eba269ef93 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=dbc1c0a827a07939 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=f5b936d46ea4d04b on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=fea51144f56244ed on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=b1091efb4b131861 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=2018faa680a43534 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=55d170cb58d43564 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=c4b1044dd48d6f48 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=e88aad31fe5b62cd on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=6f77ecb14b8eb707 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=bf5e75b3e1dd494d on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=8315888cd0b47c30 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=f6b8d1ae1e1701a0 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=32580919d6b97fe5 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=7c2a14a88d7cc76f on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=c8374e871bbb4c08 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=6372e09ba5ff4e94 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=81cb8f646debee6f on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=d9711fb52f1e9a0f on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=bf89fc8e337ec9ee on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=e7351b41ca0af69d on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=979aad71d20775af on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=ac5b42f3b7fda07b on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=1afc3add6f501653 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=a6d6ed998f63deb6 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=9ce488931d09a228 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=0935fc1619d8d9bf on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=18447261551c48d1 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=de3928d3685c8bb9 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=9de16c4884200c85 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=8df98ae848a31241 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=564a3a71003bf299 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=b524404d02faf446 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=1aa75288036d59fe on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=ea99db172f3318fd on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=0d4172418f01303b on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=270975f1ba95d1de on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=99e851ea75c5eecb on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=06cdb95cd5f48382 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=6e57985ab7668501 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=f067288092c2816d on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=73fda23b6431b207 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=a2ad756e6a197bf6 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=d9b4ba5b3d6e7644 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=be3ec58883315105 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=9cbb0597c402c733 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=f92f44ed8b10b4fe on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=1a4c9fa6aaf8909a on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=c411190023f1ca05 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=ba9bb777ce7f647c on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=6ecd6c476e040480 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=36c91fd9d0bd8f06 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=6f98b0ae00dd5991 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=e0ce86e36a4eb3fd on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=6f032abd6b103fc5 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=c6b7ec922c7218e6 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=bac27413567eebc4 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=b53d61a4fdd83499 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=0e14adbcbdfc3f18 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=54f6bd8c34d9078b on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=49fad64b7e025dc4 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=73f8b2950117d081 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=dda401dfb0e62eee on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=163205585cf04e27 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=c8bfd19be4cc2921 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=bf40cb18e726e5b5 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=991ec03a1351ea5a on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=ea160c659f0a5aa5 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=5854ad4cabd6a01a on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=2e56fdd0143e47d0 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=7769bd5fa7284583 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=cc35c03b8e022f64 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=c3462296cd45e7e1 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=7fb66cd857bc578f on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=4a9d3b3acabf3087 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=a3f738060ec4974b on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=a3a08e3dda6ddd35 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=56dbfe41bcdf192d on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=85dec0d3b7c22083 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=ef0edc4bd9e352ed on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=ef916fbb61233c03 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=b83c517cb0f5b3ce on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=d1397b8c7d60b33b on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=734ac52d8c851c09 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=2bf79fde5f0c9b36 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=3b82280d6035af6f on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=ca255b565b96d113 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=f70a1ac7cb9b930f on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=336e7d5fbf2426f8 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=6f3aa1f872af6610 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=472918ce8e3ce1dd on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=fdf86db04485a922 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=d26c63784b849f76 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=f66a195a6b7ef076 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=b31fbb01fc453c8f on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=4af3792c5e54b4e0 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=807bbdc7c8a0e8e1 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=9cce5fc7f62f972a on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=b4c07d0a761ed1ad on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=6e43e2a5b5ff9248 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=f0d4a2c34e1261d2 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=545f9bf9c0bbfb8a on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=c5774c761ca399fd on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=d5d0c31fd5e21114 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=7ce324e4be6998ec on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=2b108c4ee4fb5644 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=cb3e8eb3c59c1204 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=e4f19e0519e1c069 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=e8aeec5541a4edae on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=d5e01b68f3825f9c on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=1d877d3e81ebc0a8 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=3348e0dc69132e40 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=12022fdd43e64851 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=2080d23d306b1ea6 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=411db8c65db3925c on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=c251194a7aba7260 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=12aa867b048a6716 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=defbb2fb3643452c on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=f63910bebb42bb93 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=13c76ed55d2ea3d8 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=f1c8479ecbfcb174 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=28e304cdbe9b9d40 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=244e29cd6d8f8d78 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=49936c6e03f95eca on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=50a2b1ce785fd7bc on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=a21c7ec24c863590 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=d717ef21279d7f6a on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=6773f6f06b2d4c8e on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=546a98a1e4f3d7bc on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=83d1786d8fafe6eb on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=401b6f7514e0aec8 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=bb03bf23223cfd33 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=4fad10d5ac398a3b on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=4c804b73618af001 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=6d3de86bb74af4fc on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=fe19e06b319c7553 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=a25ae38216b31799 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=ebb75b00c1232ee1 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=557211f69678102a on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=08c9e3964a75c15e on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=1b2fccbb719f48c6 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=4e9f42a651113c4f on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=3283b03b1cdc8b8f on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=d4e9d9e85f5bc476 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=b4c87a5fd8937f64 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=007ae356b7da914f on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=be0e6e622be500b5 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=851942b1e6770c38 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=b015a7c07b451105 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=89625ccc1b3b8f35 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=993b540d1740a90e on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=965450d127e7caf2 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=677c6998572d57f8 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=307ea18d4703f1fb on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=d2342d0b347235f4 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=4b41b86dbe023720 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=8f897a498321238d on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=15799305a4d8eb4b on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=c2fed2ccdda555fc on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=cef8ee3150873c6c on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=4f4705ada1e91538 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=a9914604be3269fb on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+watchdog: stalled >8s; exit for respawn
+error: exit status 2
+reserved id=fba748a3e719ea79 on http://127.0.0.1:8087 (state=active)
+active: unit=radar-bench endpoint=rig-radar:2222
+Connection to rig-radar.tail6b8ad3.ts.net. closed by remote host.
+client_loop: send disconnect: Broken pipe
