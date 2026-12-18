@@ -1,6 +1,6 @@
 //! SEGGER-RTT-style target-RAM ring for lossless radar-frame exfil, plus a
 //! host->device command mailbox — both drained/driven over SWD by the host
-//! bridge (see docs/re/07-streaming.md).
+//! bridge (`tools/radar-workspace/swd_agent.py`).
 //!
 //! Why a ring (not snapshotting FRAME_BUF): the SoC's DMA overwrites the
 //! 200-byte FRAME_BUF circularly at ~50 Hz. A host that snapshots it races the

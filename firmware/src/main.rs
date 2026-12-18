@@ -7,7 +7,8 @@
 //!   - 02-bus.md      : peripheral/pin map, SPI0+DMA data path
 //!
 //! Status: hardware access layer (clocks, pins, I2C0, SPI0+DMA, USART1) is
-//! RE-faithful; the radar register tables and signal processing are TODO.
+//! RE-faithful and HW-verified; the 80-entry boot table is replayed, and range
+//! is computed on the GD32 by `dsp` (see docs/re/05 and docs/re/06).
 
 #![no_std]
 #![no_main]

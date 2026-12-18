@@ -9,18 +9,23 @@ bring-up recovered in [`../docs/re/`](../docs/re/).
 
 | Layer | State |
 | --- | --- |
-| Clocks / peripheral enables (`rcu`) | RE-faithful; PLL→72 MHz SYSCLK word is TODO |
-| Pin mux (`gpio`) — I2C0 PB6/7, SPI0 PA4/5/7 | RE-confirmed pins |
-| I2C0 master, S3KM111L control (`i2c`, `s3km111l`) | transaction flow ported from vendor `FUN_08004410`; **80-register boot table extracted & baked in** |
-| Host poll/report loop (`main`) | mirrors vendor `FUN_08007e4c`: poll result regs → report |
-| UART protocol (`protocol`) | Ai-Thinker framing, delimiters confirmed in vendor `.data` |
-| SPI0 + DMA data path (`datapath`) | wired to `SPI0_DATA`; direction/format TODO |
-| USART1 host UART (`usart`) | functional; exact baud divisor TODO |
-| Radar signal processing | **runs on the S3KM111L SoC**, not the GD32 — reconfigure it via the register map |
+All of this is verified on hardware (HITL rig, Nov 2026).
 
-The firmware is a functionally-complete thin host. Remaining work is
-*interpretation* (result-register field semantics, chirp-param meanings, SPI0
-frame format), not structural RE — see `../docs/re/03-architecture.md`.
+| Layer | State |
+| --- | --- |
+| Clocks / peripheral enables (`rcu`) | IRC8M → PLL → 72 MHz, register values read from the running vendor firmware over SWD |
+| Pin mux (`gpio`) — I2C0 PB6/7, SPI0 PA4/5/7 | RE-confirmed pins |
+| I2C0 master, S3KM111L control (`i2c`, `s3km111l`) | transaction flow ported from vendor `FUN_08004410`; **80-register boot table extracted & baked in**; SoC ACKs and reads back the table |
+| SPI0 + DMA data path (`datapath`) | SPI0 **slave** + DMA CH1 circular receive of the SoC's ~100-byte frames (the SoC is the SPI master) |
+| Range (`dsp`) | our own fixed-point DFT of each frame's 43 range-profile samples + sub-bin parabolic interpolation; calibrated bin → metres (`../docs/re/05-calibration.md`) |
+| Carrier hopping (`main`, `rtt`) | firmware steps the VCO fine-tune DAC (reg `0x70`) and tags each frame, for stepped-frequency absolute range (`RADAR_RTT v2`) |
+| Frame streaming (`rtt`) | lossless RTT-style RAM ring drained over SWD, plus a host → device command mailbox; feeds `../tools/radar-workspace` |
+| UART protocol (`protocol`, `usart`) | USART1 256000 8N1 (vendor divisor 281); reports in the vendor's `55 55 AA AA <type> <lo> <hi>` format |
+
+The SoC still does the radar front end (chirp generation, mixing, ADC); we
+configure it over I²C and do the range processing on the GD32. Findings and
+next steps: `../docs/re/05-calibration.md` and
+`../docs/re/06-capabilities-and-roadmap.md`.
 
 The firmware is **dependency-free**: the Cortex-M23 runtime (vector table, reset
 handler, panic handler, delay) lives in [`src/rt.rs`](src/rt.rs) and the memory
@@ -73,10 +78,13 @@ src/rcu.rs        clock + peripheral-enable bring-up
 src/gpio.rs       alternate-function pin mux
 src/i2c.rs        I2C0 master (ported vendor transaction flow)
 src/s3km111l.rs   radar driver: read/write reg + table replay (dev 0x40/0x44)
-src/datapath.rs   SPI0 + DMA CH0 radar-sample stream
+src/datapath.rs   SPI0 slave + DMA CH1 radar-frame stream from the SoC
+src/dsp.rs        fixed-point DFT range finder + sub-bin interpolation
+src/rtt.rs        RAM ring + command mailbox for SWD streaming
+src/protocol.rs   Ai-Thinker UART framing (reports + config commands)
 src/usart.rs      USART1 host UART
 src/rt.rs         in-crate Cortex-M23 runtime (vectors, reset, panic, delay)
-src/main.rs       bring-up in the vendor's order, then your algorithm loop
+src/main.rs       bring-up in the vendor's order, then frame → range → report loop
 link.x            self-contained linker script (vector placement + memory map)
 BUILD.bazel       rust_binary + firmware_binary(board = "gd32e230")
 MODULE.bazel      bzlmod: pins @firmware + registers the thumbv8m.base toolchain

@@ -6,7 +6,7 @@ experiments for range/precision, **D** distributed coherent aperture — a
 self-organizing, infrastructure-free radar network (updated 2026-11-15).
 
 ## What works from source today
-Our GD32 firmware (branch `firmware/from-source-bringup`, PR #1) is a complete
+Our GD32 firmware ([`firmware/`](../../firmware), merged in PR #1) is a complete
 radar host built entirely from RE'd code:
 - Boots the GD32E230 @72 MHz; brings up I²C0, USART1, SPI0, DMA.
 - Configures the S3KM111L over I²C with the 80-entry boot table (SoC ACKs).
